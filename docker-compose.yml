@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  web:
+    image: justinmoretto/lab06-nginx:1.0
+    container_name: lab06-nginx
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+
+    # Optional: override image content with local files (for quick edits)
+    # volumes:
+    #   - ./Docs:/usr/share/nginx/html:ro
